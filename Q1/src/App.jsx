@@ -9,7 +9,6 @@ const ChildComponent = ({ name, age }) => {
   );
 };
 const ParentComponent = () => {
-  // Variables define kiye
   const userName = "Prince";
   const userAge = 20;
 
